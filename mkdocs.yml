@@ -1,0 +1,5 @@
+site_name: Documentación Técnica
+theme:
+  name: material
+repo_url:  https://github.com/paco-sg/mkdocs
+repo_name: mkdocs
